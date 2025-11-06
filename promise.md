@@ -1,0 +1,1 @@
+I promoise to never use private key associated with real money in plain text. 
